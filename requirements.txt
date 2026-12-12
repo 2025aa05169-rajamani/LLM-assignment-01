@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+pyarrow
+torch
+transformers
+datasets
+accelerate
+peft
+trl
+bitsandbytes
+pymupdf
+langdetect

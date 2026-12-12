@@ -1,0 +1,9 @@
+data/raw_pdfs/
+data/processed_txt/
+data/packed/
+artifacts/
+__pycache__/
+.ipynb_checkpoints/
+*.safetensors
+*.bin
+.venv/
