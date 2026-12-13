@@ -1,0 +1,16 @@
+{"instruction": "What does a process window study help with?", "response": "It helps operators find stable temperature, pressure, and cycle time settings."}
+{"instruction": "What OEE value is often cited as world class?", "response": "An OEE of eighty-five percent is often cited as world class for discrete manufacturing."}
+{"instruction": "What should a shift handover note include?", "response": "It should list the production order, machine alarms, open maintenance requests, material shortages, and deviations from the standard work instruction."}
+{"instruction": "How do andon systems help?", "response": "Andon systems alert supervisors immediately when a station stops, which shortens response time."}
+{"instruction": "What causes flash in injection molding?", "response": "Flash appears when molten plastic escapes the parting line, usually due to excessive injection pressure or insufficient clamp force."}
+{"instruction": "What does the availability factor of OEE account for?", "response": "Availability accounts for stops such as breakdowns and changeovers."}
+{"instruction": "What is the difference between starvation and blocking on an assembly line?", "response": "Starvation happens when an upstream station fails to deliver parts on time, while blocking occurs when a downstream station cannot accept parts."}
+{"instruction": "What does OEE measure?", "response": "OEE measures how well a manufacturing operation uses its scheduled production time."}
+{"instruction": "List typical preventive maintenance tasks for CNC machines.", "response": "Typical tasks include lubricating guideways and ball screws, inspecting spindle bearings, replacing coolant filters, and verifying axis backlash."}
+{"instruction": "Which three factors make up OEE?", "response": "OEE is the product of availability, performance, and quality."}
+{"instruction": "What are maintenance schedules usually based on?", "response": "They are usually based on operating hours rather than calendar time."}
+{"instruction": "Why use a standard handover template?", "response": "A standard template reduces missed information and shortens the handover meeting."}
+{"instruction": "How can sink marks be reduced?", "response": "Sink marks can be reduced by increasing packing pressure and holding time."}
+{"instruction": "Why does warpage occur?", "response": "Warpage results from differential shrinkage, so uniform wall thickness and balanced cooling channels are recommended."}
+{"instruction": "What is preventive maintenance?", "response": "Preventive maintenance is a planned strategy performed at fixed intervals to reduce the likelihood of equipment failure."}
+{"instruction": "Why do technicians use a maintenance management system?", "response": "They record each task so that trends in downtime can be analysed."}
