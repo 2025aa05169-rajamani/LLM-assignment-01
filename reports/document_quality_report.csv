@@ -1,0 +1,3 @@
+document,characters,words,lines,repeated_line_fraction,replacement_character_count,flags,passed_heuristics
+Reinforcement Learning.txt,725240,119548,10799,0.038,0,,True
+ServiceNow Brazil Release Notes.txt,1660643,231875,38063,0.32,0,repeated_lines,False
