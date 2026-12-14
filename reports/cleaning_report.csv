@@ -1,0 +1,5 @@
+stage,documents,removed_at_step
+Extracted documents,2,0
+Length filter (>= 150 words),2,0
+Exact deduplication,2,0
+English language filter,2,0

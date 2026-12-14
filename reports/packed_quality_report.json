@@ -1,0 +1,18 @@
+{
+  "train": {
+    "split": "train",
+    "sequences": 178,
+    "issues": [],
+    "passed": true
+  },
+  "eval": {
+    "split": "eval",
+    "sequences": 397,
+    "issues": [],
+    "passed": true
+  },
+  "document_split_disjoint": true,
+  "token_accounting_passed": true,
+  "train_full_token_fraction": 0.9965,
+  "eval_full_token_fraction": 0.9987
+}

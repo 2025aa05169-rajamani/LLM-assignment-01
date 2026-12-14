@@ -11,3 +11,8 @@ trl
 bitsandbytes
 pymupdf
 langdetect
+requests
+tqdm
+ipykernel
+ipywidgets
+jupyterlab
