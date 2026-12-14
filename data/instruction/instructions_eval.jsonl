@@ -1,0 +1,4 @@
+{"instruction": "Which methods help prioritise downtime causes?", "response": "Root cause analysis methods such as the five whys and Pareto charts help teams prioritise the few causes that account for most lost minutes."}
+{"instruction": "What causes short shots in injection molding?", "response": "Short shots occur when the cavity does not fill completely, often due to low melt temperature, low injection pressure, or blocked vents."}
+{"instruction": "Why track OEE by shift and machine?", "response": "It highlights the largest loss categories and guides improvement projects."}
+{"instruction": "How can condition monitoring improve maintenance?", "response": "Vibration and temperature sensing can trigger maintenance only when measurements drift beyond agreed limits."}

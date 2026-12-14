@@ -23,7 +23,8 @@ RULES = [
     (r"^#+\s*Part A\s*[—-]\s*Step [23]\b|^#+\s*A[23]\)", "s02_tokenize_model.py"),
     (r"^#+\s*Part A\s*[—-]\s*Step [45]|^#+\s*A[45]\)", "s03_cpt_eval.py"),
     (r"^#+\s*Part B|^#+\s*B[123]\)|^#\s*Part C|^#+\s*C[123]\)", "s04_qlora_inference.py"),
-    (r"^#+\s*Recommended Metrics|^#+\s*Team Assignment|^#+\s*Final (Checklist|Recommendation)|^#+\s*Deliverables",
+    (r"^#+\s*Recommended Metrics|^#+\s*Team Assignment|^#+\s*Final (Checklist|Recommendation|deployment)|^#+\s*Deliverables"
+     r"|^#+\s*Consolidated Results|^#+\s*Brief analysis",
      "s05_wrapup.py"),
 ]
 FIRST = "s00_setup.py"
@@ -37,7 +38,11 @@ def _src(cell):
     return "".join(s) if isinstance(s, list) else s
 
 
-def split(nb_path):
+def split(nb_path, force=False):
+    existing = [n for n in ORDER if (SECTIONS / n).exists()]
+    if existing and not force:
+        sys.exit(f"Refusing to overwrite existing section files {existing}: members' work would be lost.\n"
+                 f"split is a ONE-TIME bootstrap. Use 'build' to assemble. Re-run with --force only if you are sure.")
     nb = json.loads(Path(nb_path).read_text(encoding="utf-8"))
     files = {name: [] for name in ORDER}
     cur = FIRST
@@ -103,6 +108,10 @@ def build(nb_path):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3 or sys.argv[1] not in ("split", "build"):
+    args = [a for a in sys.argv[1:] if a != "--force"]
+    if len(args) != 2 or args[0] not in ("split", "build"):
         sys.exit(__doc__)
-    {"split": split, "build": build}[sys.argv[1]](sys.argv[2])
+    if args[0] == "split":
+        split(args[1], force="--force" in sys.argv)
+    else:
+        build(args[1])

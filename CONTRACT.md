@@ -71,6 +71,33 @@ from common import contract_checks as cc
 
 Each owner does this refactor in their own file. Until done, running sections out of order will fail with `NameError`.
 
+## Synthetic starter data (so nobody waits for upstream)
+`python tools/make_synthetic_data.py [--tiny-model]` creates a minimal artifact for **every** handoff above:
+
+| Handoff | Synthetic file | Who can start immediately |
+|---|---|---|
+| raw input | `data/raw_pdfs/synthetic_*.pdf` (8 PDFs: 5 clean + 1 exact duplicate + 1 too-short + 1 French) | M1 (every cleaning filter removes exactly 1 doc: 8 -> 7 -> 6 -> 5) |
+| #1 clean corpus | `data/processed_txt/synthetic_*.txt` (5 docs) | M2, M4 |
+| #3 packed dataset | `data/packed/packed_sequences.parquet` (40 x 512, real Qwen tokenizer ids) | M3 |
+| #4 CPT checkpoint | `artifacts/cpt_model_final/` (**tiny random** Qwen2, real tokenizer; local only, regenerate with `--tiny-model`) | M4 (plumbing only) |
+| #5 instructions | `data/instruction/instructions_{train,eval}.jsonl` (16 / 4) | M4 B2/B3 |
+| report | `reports/synthetic_cleaning_stats.csv`, `reports/synthetic_token_stats.csv` | all |
+
+Rules:
+- Synthetic data is for **pipeline plumbing only**: tiny, repeated text and a random model give meaningless loss/perplexity. **Never report results from it.**
+- When real upstream output exists, the producer overwrites the fixed-name file (packed parquet, instruction JSONL); consumers then re-run.
+- `synthetic_*` raw/txt files are committed; real PDFs and `artifacts/` are not (see `.gitignore`). Delete the `synthetic_*` files before the final real run so they do not pollute the corpus.
+
+## Member 4 smoke test (no GPU, no network)
+```powershell
+$env:LLM_SMOKE='1'; $env:PYTHONIOENCODING='utf-8'
+python tools/make_synthetic_data.py --tiny-model     # once
+python sections/s04_qlora_inference.py               # whole Part B + C on the tiny model, a few minutes on CPU
+```
+Writes only to `reports/smoke/`, `artifacts/adapters_smoke/`, `data/instruction/smoke_*.jsonl`. It verifies wiring (SFT with chat template,
+adapter switching, speculative decoding, cost maths), not quality. 4-bit rows are marked `SMOKE stand-in: NOT 4-bit` because
+bitsandbytes needs CUDA. Real runs: unset `LLM_SMOKE` on the RTX 6000 server.
+
 ## Environment
 - Install: `pip install -r requirements.txt` (pinned versions identical for all 4 members).
 - Do not commit: raw PDFs, `artifacts/`, model weights, caches (see `.gitignore`).

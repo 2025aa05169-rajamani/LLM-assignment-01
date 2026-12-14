@@ -1,0 +1,42 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 776 >>
+stream
+BT /F1 11 Tf 14 TL 50 750 Td
+(Overall Equipment Effectiveness, or OEE, measures how well a manufacturing operation uses) '
+(its scheduled production time. It is the product of three factors: availability,) '
+(performance, and quality. Availability accounts for stops such as breakdowns and) '
+(changeovers. Performance compares actual cycle time to the ideal cycle time, capturing) '
+(slow cycles and minor stops. Quality is the share of produced parts that are good on the) '
+(first pass. An OEE of eighty-five percent is often cited as world class for discrete) '
+(manufacturing. Tracking OEE by shift and by machine highlights the largest loss categories) '
+(and guides improvement projects such as quick changeover, preventive maintenance, and) '
+(operator training.) '
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1138
+%%EOF
