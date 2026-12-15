@@ -19,7 +19,7 @@ INSTR_EVAL_JSONL = INSTR_DIR / "instructions_eval.jsonl"
 ADAPTER_DIR = ARTIFACTS_DIR / "adapters" / "balanced_adapter_final"
 
 CONFIG = {
-    "domain": "manufacturing",  # or 'finance'
+    "domain": "itsm",  # IT Service Management
     "base_model_name": "Qwen/Qwen2.5-1.5B-Instruct",
     "max_seq_len": 512,
     "eval_split_ratio": 0.10,
@@ -40,9 +40,9 @@ CONFIG = {
 
 # Fixed prompts: identical across all sections so results are comparable.
 DOMAIN_PROMPTS = [
-    "Explain preventive maintenance strategy for CNC machines in a factory.",
-    "What are key causes of defects in injection molding and how to reduce them?",
-    "How does Overall Equipment Effectiveness (OEE) help manufacturing operations?",
+    "Explain Incident Management process of an enterprise.",
+    "What are key components of a change management process?",
+    "How do we enforce segregation of duty in change management?",
 ]
 GENERAL_PROMPTS = [
     "The capital of France is...",

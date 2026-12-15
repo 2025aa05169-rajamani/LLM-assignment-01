@@ -1,0 +1,5 @@
+step,doc_count,removed_since_prev
+before_cleaning,13,
+after_length_filter,12,1.0
+after_deduplication,11,1.0
+after_language_filter,10,1.0
