@@ -1,2 +1,2 @@
 model_name,total_params,trainable_params,num_decoder_layers,num_attention_heads,hidden_size,head_dimension,vocab_size,lm_head_out_features,lm_head_matches_vocab
-C:\Users\gssrsrid\models\Qwen2.5-0.5B-Instruct,494032768,494032768,24,14,896,64,151936,151936,True
+Qwen/Qwen2.5-0.5B-Instruct,494032768,494032768,24,14,896,64,151936,151936,True

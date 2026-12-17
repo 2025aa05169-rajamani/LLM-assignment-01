@@ -1,0 +1,4 @@
+Read the text below and generate {n} instruction-response pairs in JSON list format. Use ONLY facts from the text. Each item must have keys: instruction, response.
+
+TEXT:
+{chunk}

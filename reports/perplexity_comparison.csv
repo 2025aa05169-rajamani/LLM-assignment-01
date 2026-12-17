@@ -1,0 +1,2 @@
+base_model_ppl,cpt_model_ppl,ppl_reduction_percent,n_heldout_sequences,seq_len
+18.042656493265504,7.3626967498801585,59.19283420028356,79,512

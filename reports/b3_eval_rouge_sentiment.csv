@@ -1,0 +1,13 @@
+task,model,rougeL,sentiment_acc
+qa,CPT,0.212,
+sentiment,CPT,0.188,0.0
+summarization,CPT,0.238,
+qa,A_low,0.258,
+sentiment,A_low,0.439,0.4
+summarization,A_low,0.522,
+qa,B_balanced,0.369,
+sentiment,B_balanced,0.842,0.9
+summarization,B_balanced,0.788,
+qa,C_high,0.38,
+sentiment,C_high,0.872,0.8
+summarization,C_high,0.864,

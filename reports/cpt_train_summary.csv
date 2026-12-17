@@ -1,0 +1,2 @@
+train_runtime_s,final_train_loss,final_eval_loss,steps,peak_vram_gb
+424.97,1.888779125213623,1.9963676929473877,100,9.09744930267334

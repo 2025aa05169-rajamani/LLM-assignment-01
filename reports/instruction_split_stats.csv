@@ -1,0 +1,5 @@
+task,eval,train,total
+qa,30,120,150
+sentiment,30,120,150
+summarization,30,120,150
+ALL,90,360,450
