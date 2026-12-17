@@ -1,7 +1,17 @@
-data/raw_pdfs/
-data/processed_txt/
-data/packed/
+# Real data stays local; synthetic dev data is shared (see tools/make_synthetic_data.py)
+data/raw_pdfs/synthetic_*.pdf
+data/processed_txt/synthetic_*.txt
+data/packed/packed_sequences.parquet
+# NOTE: real runs overwrite packed_sequences.parquet; do not commit it after switching to real data.
+
+# Model artifacts are never shared. Regenerate the tiny checkpoint with:
+#   python tools/make_synthetic_data.py --tiny-model
 artifacts/
+
+# Smoke-test outputs (LLM_SMOKE=1) - never commit or report these
+reports/smoke/
+data/instruction/smoke_*.jsonl
+
 __pycache__/
 .ipynb_checkpoints/
 *.safetensors
